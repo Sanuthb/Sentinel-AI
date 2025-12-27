@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic
+scikit-learn
+joblib
+requests
+google-generativeai
+pandas
+numpy
+motor
+python-dotenv
+pytest
+httpx
